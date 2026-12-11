@@ -1,0 +1,15 @@
+{
+  "name": "vibesono",
+  "owner": {"name": "VibeSono contributors"},
+  "metadata": {"description": "VibeSono: score-to-picture music, SFX and mixing for videos made with code."},
+  "plugins": [
+    {
+      "name": "vibesono",
+      "source": "./",
+      "description": "Score-to-picture background music, procedural sound effects and voice-aware mixing for videos made with code.",
+      "version": "0.2.0",
+      "license": "MIT",
+      "keywords": ["audio", "music", "sfx", "mixing", "video"]
+    }
+  ]
+}

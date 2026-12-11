@@ -1,0 +1,8 @@
+{
+  "name": "vibesono",
+  "version": "0.2.0",
+  "description": "Score-to-picture background music, procedural sound effects and voice-aware mixing for videos made with code. Offline, deterministic, numpy + scipy only.",
+  "author": {"name": "VibeSono contributors"},
+  "license": "MIT",
+  "keywords": ["audio", "music", "bgm", "sfx", "mixing", "loudness", "remotion", "video"]
+}

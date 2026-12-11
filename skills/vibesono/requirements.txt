@@ -1,0 +1,5 @@
+# VibeSono runtime: only these two are required.
+numpy>=1.22
+scipy>=1.8
+# Optional: `check --png` plots.
+# matplotlib>=3.5

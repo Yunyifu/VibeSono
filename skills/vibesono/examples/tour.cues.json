@@ -1,0 +1,27 @@
+{
+  "_comment": "Sound effects for the style tour. 'at' is the sync moment: a whoosh peaks there, a riser tops out there.",
+  "duration": 60,
+  "fps": 30,
+  "markers": {"drop1": 8, "drop2": 40},
+  "defaults": {"gain_db": -10},
+  "cues": [
+    {"at": "f:0", "sfx": "whoosh_up", "gain_db": -14},
+    {"at": 1.0, "sfx": "pop"},
+    {"at": 1.5, "sfx": "pop"},
+    {"at": 2.0, "sfx": "pop_hi"},
+    {"at": 3.2, "sfx": "typing", "gain_db": -14},
+    {"at": 5.0, "sfx": "counter", "gain_db": -14},
+    {"at": "drop1", "sfx": "whoosh_big", "gain_db": -12},
+    {"at": 12.0, "sfx": "success"},
+    {"at": 18.0, "sfx": "card"},
+    {"at": 18.5, "sfx": "card"},
+    {"at": 19.0, "sfx": "card"},
+    {"at": 21.0, "sfx": "scribble"},
+    {"at": 26.0, "sfx": "notify"},
+    {"at": 33.0, "sfx": "clock", "gain_db": -16},
+    {"at": "drop2", "sfx": "flash", "gain_db": -12},
+    {"at": 44.0, "sfx": "tada", "gain_db": -12},
+    {"at": 50.0, "sfx": "shimmer", "gain_db": -12},
+    {"at": 56.0, "sfx": "chime", "gain_db": -12}
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "VibeSono"
+  short_description: "Score music to picture, synthesize SFX, mix narrated videos"
+  brand_color: "#7C5CFF"
+  default_prompt: "Use $vibesono to score background music and sound effects for this video, mix them with the voiceover, and report the loudness and where the hits land."
+policy:
+  allow_implicit_invocation: true

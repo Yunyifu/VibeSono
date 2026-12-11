@@ -1,0 +1,25 @@
+{
+  "_comment": "A one-minute tour of every style. Each 8-second section is tempo-fitted so its end lands on a bar line.",
+  "duration": 60,
+  "fps": 30,
+  "seed": 7,
+  "markers": {
+    "drop1": 8,
+    "chorus": 16,
+    "drop2": 40,
+    "outro": 56
+  },
+  "sections": [
+    {"name": "intro", "style": "warm", "to": "drop1", "energy": [0.2, 0.8], "end": ["riser", "cut"]},
+    {"name": "build", "style": "uplift", "to": "chorus", "energy": 0.85, "start": "hit"},
+    {"name": "play", "style": "bounce", "to": 24, "energy": [0.5, 0.9]},
+    {"name": "chill", "style": "lofi", "to": 32, "energy": 0.8, "end": "tape-stop"},
+    {"name": "mystery", "style": "tension", "to": "drop2", "energy": [0.3, 0.95], "end": ["riser", "cut"]},
+    {"name": "show", "style": "hype", "to": 48, "energy": 0.8, "start": "hit"},
+    {"name": "reflect", "style": "ambient", "to": "outro", "energy": 0.6, "end": "final"}
+  ],
+  "hits": [
+    {"at": "drop1", "sfx": "impact_soft", "gain_db": -8}
+  ],
+  "master": {"lufs": -16, "true_peak": -1}
+}
